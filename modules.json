@@ -142,5 +142,23 @@
     ],
     "htmlUrl": "html/8. INF7_PjBL_Pengolahan_Data_Informasi_dan_Konten.html",
     "epubUrl": "epub/8. INF7_PjBL_Pengolahan_Data_Informasi_dan_Konten.epub"
+  },
+  {
+    "id": "inf7-bab3-sub-c",
+    "title": "Cara Menyimpan Konten",
+    "chapter": "Bab 3 • Subbab C",
+    "project": "Pustaka Referensi Digital & Peta Backup 3-2-1 (10+ Sumber Belajar)",
+    "desc": "Mempelajari 5 cara menyimpan konten dari internet (Bookmark, Cloud Storage, Aplikasi Penyimpan Pocket/Instapaper, Screenshot/Snipping Tool, dan Download legal), etika hak cipta, aturan Backup 3-2-1, simulasi pencarian pustaka digital, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/9. INF7_PjBL_Cara_Menyimpan_Konten.html",
+    "epubUrl": "epub/9. INF7_PjBL_Cara_Menyimpan_Konten.epub"
   }
 ]
