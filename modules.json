@@ -34,5 +34,23 @@
     ],
     "htmlUrl": "html/2. INF7_PjBL_Algoritma_dan_Dasar_Pemrograman.html",
     "epubUrl": "epub/2. INF7_PjBL_Algoritma_dan_Dasar_Pemrograman.epub"
+  },
+  {
+    "id": "inf7-bab2-sub-a",
+    "title": "Mengenal Data",
+    "chapter": "Bab 2 • Subbab A",
+    "project": "Buku Data Mini Kelas (Tabel Spreadsheet/CSV Terstruktur & Ringkasan Informasi)",
+    "desc": "Mengenal perbedaan data vs informasi, data primer vs sekunder, tipe dan format sel spreadsheet (Number, Currency, Percentage, Text, Date), format CSV, kualitas dan etika privasi data, simulasi pencarian data, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/3. INF7_PjBL_Mengenal_Data.html",
+    "epubUrl": "epub/3. INF7_PjBL_Mengenal_Data.epub"
   }
 ]
