@@ -250,5 +250,23 @@
     ],
     "htmlUrl": "html/14. INF7_PjBL_Fakta_Opini_dan_Hoaks.html",
     "epubUrl": "epub/14. INF7_PjBL_Fakta_Opini_dan_Hoaks.epub"
+  },
+  {
+    "id": "inf7-bab4-sub-a",
+    "title": "Ruang Publik Virtual",
+    "chapter": "Bab 4 • Subbab A",
+    "project": "Piagam Netiket & Peta Platform Ruang Publik Virtual Kelas (1 Halaman)",
+    "desc": "Mempelajari konsep ruang publik virtual vs nyata, 5 karakteristik ruang publik virtual (interaksi online, akses bebas, berbagi informasi, pertukaran budaya & pengetahuan, partisipasi online), ragam platform media sosial, etika berinternet (netiket), jejak digital aktif vs pasif, simulasi alur unggah aman, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/15. INF7_PjBL_Ruang_Publik_Virtual.html",
+    "epubUrl": "epub/15. INF7_PjBL_Ruang_Publik_Virtual.epub"
   }
 ]
