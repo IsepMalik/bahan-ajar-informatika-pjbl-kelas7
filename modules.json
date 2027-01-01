@@ -160,5 +160,23 @@
     ],
     "htmlUrl": "html/9. INF7_PjBL_Cara_Menyimpan_Konten.html",
     "epubUrl": "epub/9. INF7_PjBL_Cara_Menyimpan_Konten.epub"
+  },
+  {
+    "id": "inf7-bab3-sub-d",
+    "title": "Relevansi Hasil Pencarian",
+    "chapter": "Bab 3 • Subbab D",
+    "project": "Lembar Eksperimen & Panduan Pencarian Cerdas (4 Query + Evaluasi Snippet)",
+    "desc": "Mempelajari konsep relevansi hasil pencarian, merumuskan kata kunci spesifik, 4 operator penelusuran (tanda kutip ganda, minus, site:, filetype:), evaluasi judul/snippet/tanggal/domain, simulasi pencocokan kata kunci, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/10. INF7_PjBL_Relevansi_Hasil_Pencarian.html",
+    "epubUrl": "epub/10. INF7_PjBL_Relevansi_Hasil_Pencarian.epub"
   }
 ]
