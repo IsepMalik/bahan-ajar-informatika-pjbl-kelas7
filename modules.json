@@ -106,5 +106,23 @@
     ],
     "htmlUrl": "html/6. INF7_PjBL_Pengolahan_Data_Lanjutan.html",
     "epubUrl": "epub/6. INF7_PjBL_Pengolahan_Data_Lanjutan.epub"
+  },
+  {
+    "id": "inf7-bab3-sub-a",
+    "title": "Data, Informasi, dan Konten",
+    "chapter": "Bab 3 • Subbab A",
+    "project": "Paket Konten Digital Terkurasi & Arsip Cloud (Infografis + 3 Folder Kategori)",
+    "desc": "Mempelajari perbedaan data, informasi, dan konten digital, literasi informasi, penyimpanan lokal vs cloud storage (Google Drive, Dropbox, iCloud, OneDrive), struktur folder dan penamaan file rapi, simulasi pencarian arsip, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/7. INF7_PjBL_Data_Informasi_dan_Konten.html",
+    "epubUrl": "epub/7. INF7_PjBL_Data_Informasi_dan_Konten.epub"
   }
 ]
