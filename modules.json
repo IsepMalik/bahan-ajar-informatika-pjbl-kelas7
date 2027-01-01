@@ -196,5 +196,23 @@
     ],
     "htmlUrl": "html/11. INF7_PjBL_Mesin_Pencari_di_Internet.html",
     "epubUrl": "epub/11. INF7_PjBL_Mesin_Pencari_di_Internet.epub"
+  },
+  {
+    "id": "inf7-bab3-sub-f",
+    "title": "Kredibilitas Sumber Informasi",
+    "chapter": "Bab 3 • Subbab F",
+    "project": "Kartu Audit Kredibilitas & Laporan Cek Fakta Mini (3 Sampel Digital)",
+    "desc": "Mempelajari penilaian kredibilitas sumber informasi digital memakai Jurus 4 Cek (penulis & penerbit, tanggal terbit, domain & bukti data, serta cross check), tanda bahaya (red flags) berita palsu, simulasi logika verifikasi fakta, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "brown",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/12. INF7_PjBL_Kredibilitas_Sumber_Informasi.html",
+    "epubUrl": "epub/12. INF7_PjBL_Kredibilitas_Sumber_Informasi.epub"
   }
 ]
