@@ -52,5 +52,23 @@
     ],
     "htmlUrl": "html/3. INF7_PjBL_Mengenal_Data.html",
     "epubUrl": "epub/3. INF7_PjBL_Mengenal_Data.epub"
+  },
+  {
+    "id": "inf7-bab2-sub-b",
+    "title": "Perkakas Pengolah Lembar Kerja",
+    "chapter": "Bab 2 • Subbab B",
+    "project": "Dasbor Pengolah Lembar Kerja Otomatis (Spreadsheet + Grafik Dinamis)",
+    "desc": "Menguasai anatomi lembar kerja (kolom, baris, sel, range), aturan rumus diawali '=', fungsi dasar (SUM, AVERAGE, MAX, MIN, COUNT, IF), fitur Sort & Filter, penanganan error rumus, grafik dinamis, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/4. INF7_PjBL_Perkakas_Pengolah_Lembar_Kerja.html",
+    "epubUrl": "epub/4. INF7_PjBL_Perkakas_Pengolah_Lembar_Kerja.epub"
   }
 ]
