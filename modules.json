@@ -341,5 +341,24 @@
     ],
     "htmlUrl": "html/19. INF7_PjBL_Sistem_Komputer.html",
     "epubUrl": "epub/19. INF7_PjBL_Sistem_Komputer.epub"
+  },
+  {
+    "id": "inf7-bab5-sub-b",
+    "title": "Perangkat Lunak untuk Produktivitas",
+    "chapter": "Bab 5 • Subbab B",
+    "project": "Paket Portofolio Digital Terpadu & Pohon Folder Rapi (4 File)",
+    "desc": "Mempelajari 3 aplikasi produktivitas utama (pengolah kata, lembar kerja, presentasi), antarmuka grafis (GUI), manajemen file dan folder bertingkat, ekstensi file (.docx, .xlsx, .pptx, .pdf), etika surel, simulasi pengurutan, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/20. INF7_PjBL_Perangkat_Lunak_untuk_Produktivitas.html",
+    "epubUrl": "epub/20. INF7_PjBL_Perangkat_Lunak_untuk_Produktivitas.epub"
   }
 ]
