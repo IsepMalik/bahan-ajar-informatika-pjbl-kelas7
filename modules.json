@@ -88,5 +88,23 @@
     ],
     "htmlUrl": "html/5. INF7_PjBL_Pengolahan_Data_Dasar.html",
     "epubUrl": "epub/5. INF7_PjBL_Pengolahan_Data_Dasar.epub"
+  },
+  {
+    "id": "inf7-bab2-sub-d",
+    "title": "Pengolahan Data Lanjutan",
+    "chapter": "Bab 2 • Subbab D",
+    "project": "Sistem Rekap & Dasbor Interaktif Lanjutan (Referensi $, VLOOKUP, & Pivot Table)",
+    "desc": "Mempelajari referensi sel relatif, absolut ($D$1), dan campuran, fungsi pencarian antartabel VLOOKUP (mode FALSE), peringkasan data cepat dengan Pivot Table, penanganan error #N/A dan #REF!, simulasi pencarian kunci data, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "brown",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/6. INF7_PjBL_Pengolahan_Data_Lanjutan.html",
+    "epubUrl": "epub/6. INF7_PjBL_Pengolahan_Data_Lanjutan.epub"
   }
 ]
