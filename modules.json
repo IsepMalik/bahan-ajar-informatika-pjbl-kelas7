@@ -323,5 +323,23 @@
     ],
     "htmlUrl": "html/18. INF7_PjBL_Membuat_Kata_Sandi_yang_Aman.html",
     "epubUrl": "epub/18. INF7_PjBL_Membuat_Kata_Sandi_yang_Aman.epub"
+  },
+  {
+    "id": "inf7-bab5-sub-a",
+    "title": "Sistem Komputer",
+    "chapter": "Bab 5 • Subbab A",
+    "project": "Poster Peta Arsitektur Sistem Komputer & Tabel Spesifikasi Mini (1 Halaman)",
+    "desc": "Mempelajari 3 elemen utama sistem komputer (hardware, software, brainware), 4 fungsi hardware (input, process, output, storage), kedudukan sistem operasi sebagai jembatan, perbedaan RAM (memori sementara) vs SSD/HDD (penyimpanan permanen), simulasi alur kerja komputer, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/19. INF7_PjBL_Sistem_Komputer.html",
+    "epubUrl": "epub/19. INF7_PjBL_Sistem_Komputer.epub"
   }
 ]
