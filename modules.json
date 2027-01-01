@@ -304,5 +304,24 @@
     ],
     "htmlUrl": "html/17. INF7_PjBL_Memilah_Informasi_Privat_dan_Publik.html",
     "epubUrl": "epub/17. INF7_PjBL_Memilah_Informasi_Privat_dan_Publik.epub"
+  },
+  {
+    "id": "inf7-bab4-sub-d",
+    "title": "Membuat Kata Sandi yang Aman",
+    "chapter": "Bab 4 • Subbab D",
+    "project": "Kartu Resep / Algoritma Kata Sandi Aman & Checklist Keamanan Akun (1 Halaman)",
+    "desc": "Mempelajari 5 prinsip kata sandi kuat, ancaman serangan brute force, teknik passphrase (frasa sandi), algoritma pola kata sandi unik tiap akun, autentikasi dua faktor (2FA), simulasi logika kekuatan sandi, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "brown",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/18. INF7_PjBL_Membuat_Kata_Sandi_yang_Aman.html",
+    "epubUrl": "epub/18. INF7_PjBL_Membuat_Kata_Sandi_yang_Aman.epub"
   }
 ]
