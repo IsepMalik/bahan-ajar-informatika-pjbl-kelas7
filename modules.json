@@ -360,5 +360,23 @@
     ],
     "htmlUrl": "html/20. INF7_PjBL_Perangkat_Lunak_untuk_Produktivitas.html",
     "epubUrl": "epub/20. INF7_PjBL_Perangkat_Lunak_untuk_Produktivitas.epub"
+  },
+  {
+    "id": "inf7-bab5-sub-c",
+    "title": "Pengantar Jaringan Komputer dan Internet",
+    "chapter": "Bab 5 • Subbab C",
+    "project": "Peta Topologi Mini Jaringan Sekolah & Panduan Koneksi Aman (1 Halaman)",
+    "desc": "Mempelajari tipe jaringan (LAN, CAN, MAN, WAN, Internet), koneksi Wi-Fi (WLAN) & tethering, bandwidth, IP address, WWW/URL, proteksi data dengan enkripsi/HTTPS, simulasi alur paket data, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "purple",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/21. INF7_PjBL_Pengantar_Jaringan_Komputer_dan_Internet.html",
+    "epubUrl": "epub/21. INF7_PjBL_Pengantar_Jaringan_Komputer_dan_Internet.epub"
   }
 ]
