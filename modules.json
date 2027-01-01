@@ -219,8 +219,36 @@
     "id": "inf7-bab3-sub-g",
     "title": "Ekosistem Media Pers Digital",
     "chapter": "Bab 3 • Subbab G",
+    "project": "Buletin / Berita Mini Sekolah (1 Halaman) & Peta Peran Ekosistem Pers Digital",
+    "desc": "Mempelajari ekosistem media pers digital, aktor dan profesi (jurnalis/reporter, fotografer, editor/redaktur, ahli SEO, ahli keamanan informasi), peran Dewan Pers dan Kode Etik Jurnalistik, perbedaan media pers resmi vs blog pribadi, simulasi alur redaksi, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
     "color": "emerald",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
     "htmlUrl": "html/13. INF7_PjBL_Ekosistem_Media_Pers_Digital.html",
     "epubUrl": "epub/13. INF7_PjBL_Ekosistem_Media_Pers_Digital.epub"
+  },
+  {
+    "id": "inf7-bab3-sub-h",
+    "title": "Fakta, Opini, dan Hoaks",
+    "chapter": "Bab 3 • Subbab H",
+    "project": "Kartu Kampanye & Infografis Cek Fakta Mini (1 Halaman)",
+    "desc": "Mempelajari cara membedakan fakta, opini, dan hoaks di ruang digital, klasifikasi gangguan informasi (misinformasi, disinformasi, dan malinformasi), metode periksa silang (lateral reading), situs cek fakta resmi (turnbackhoax.id & cekfakta.com), simulasi logika verifikasi, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/14. INF7_PjBL_Fakta_Opini_dan_Hoaks.html",
+    "epubUrl": "epub/14. INF7_PjBL_Fakta_Opini_dan_Hoaks.epub"
   }
 ]
