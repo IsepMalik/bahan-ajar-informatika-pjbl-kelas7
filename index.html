@@ -503,6 +503,10 @@
           return matchChap && matchStatus && matchSearch;
         });
 
+        if (!allModules.length) {
+          grid.innerHTML = '<div class="empty-state"><strong>Belum ada modul yang diunggah.</strong><br />Modul pembelajaran akan otomatis tampil di sini setelah ditambahkan ke <code>modules.json</code>.</div>';
+          return;
+        }
         if (!filtered.length) {
           grid.innerHTML = '<div class="empty-state">Tidak ada modul yang cocok dengan filter pencarianmu.</div>';
           return;
