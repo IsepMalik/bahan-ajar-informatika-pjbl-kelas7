@@ -178,5 +178,23 @@
     ],
     "htmlUrl": "html/10. INF7_PjBL_Relevansi_Hasil_Pencarian.html",
     "epubUrl": "epub/10. INF7_PjBL_Relevansi_Hasil_Pencarian.epub"
+  },
+  {
+    "id": "inf7-bab3-sub-e",
+    "title": "Mesin Pencari di Internet",
+    "chapter": "Bab 3 • Subbab E",
+    "project": "Infografis & Peta Mini Indeks Mesin Pencari (6 Halaman + Inverted Index)",
+    "desc": "Mempelajari perbedaan peramban (browser) vs mesin pencari (search engine), 3 tahap kerja mesin pencari (crawling oleh bot spider, indexing katalog raksasa, ranking), konsep inverted index, simulasi pencarian indeks, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "pink",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/11. INF7_PjBL_Mesin_Pencari_di_Internet.html",
+    "epubUrl": "epub/11. INF7_PjBL_Mesin_Pencari_di_Internet.epub"
   }
 ]
