@@ -70,5 +70,23 @@
     ],
     "htmlUrl": "html/4. INF7_PjBL_Perkakas_Pengolah_Lembar_Kerja.html",
     "epubUrl": "epub/4. INF7_PjBL_Perkakas_Pengolah_Lembar_Kerja.epub"
+  },
+  {
+    "id": "inf7-bab2-sub-c",
+    "title": "Pengolahan Data Dasar",
+    "chapter": "Bab 2 • Subbab C",
+    "project": "Laporan Ringkas Analisis Data Dasar (Data Bersih + Rekap COUNTIF/SUMIF + Conditional Formatting)",
+    "desc": "Mempelajari teknik pembersihan data (data cleaning), fungsi bersyarat (COUNTIF, SUMIF, AVERAGEIF, IF), pewarnaan otomatis (Conditional Formatting), uji jumlah total, kesimpulan berbasis data, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "pink",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/5. INF7_PjBL_Pengolahan_Data_Dasar.html",
+    "epubUrl": "epub/5. INF7_PjBL_Pengolahan_Data_Dasar.epub"
   }
 ]
