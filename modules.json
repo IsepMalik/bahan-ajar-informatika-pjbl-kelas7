@@ -286,5 +286,23 @@
     ],
     "htmlUrl": "html/16. INF7_PjBL_Keseimbangan_Dunia_Virtual_dan_Nyata.html",
     "epubUrl": "epub/16. INF7_PjBL_Keseimbangan_Dunia_Virtual_dan_Nyata.epub"
+  },
+  {
+    "id": "inf7-bab4-sub-c",
+    "title": "Memilah Informasi yang Bersifat Privat dan Publik",
+    "chapter": "Bab 4 • Subbab C",
+    "project": "Panduan Audit Privasi & Matriks Sortir Data (Privat vs Publik) 1 Halaman",
+    "desc": "Mempelajari cara memilah informasi privat vs publik, pengenalan PII (Personally Identifiable Information), bahaya kebocoran kata sandi/OTP/kartu identitas/tiket, audit latar belakang foto sebelum unggah, simulasi logika privasi, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "pink",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/17. INF7_PjBL_Memilah_Informasi_Privat_dan_Publik.html",
+    "epubUrl": "epub/17. INF7_PjBL_Memilah_Informasi_Privat_dan_Publik.epub"
   }
 ]
