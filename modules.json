@@ -268,5 +268,23 @@
     ],
     "htmlUrl": "html/15. INF7_PjBL_Ruang_Publik_Virtual.html",
     "epubUrl": "epub/15. INF7_PjBL_Ruang_Publik_Virtual.epub"
+  },
+  {
+    "id": "inf7-bab4-sub-b",
+    "title": "Keseimbangan Dunia Virtual dan Nyata",
+    "chapter": "Bab 4 • Subbab B",
+    "project": "Jadwal Keseimbangan Media & Kartu Tantangan 7 Hari Digital Sehat (1 Halaman)",
+    "desc": "Mempelajari konsep keseimbangan media dan pengelolaan waktu layar (screen time), dampak penggunaan gawai berlebihan, aturan 20-20-20 untuk kesehatan mata, zona bebas gawai, mengendalikan autoplay, grafik alokasi 24 jam, simulasi alur digital sehat, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "orange",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Grafik",
+      "Kuis"
+    ],
+    "htmlUrl": "html/16. INF7_PjBL_Keseimbangan_Dunia_Virtual_dan_Nyata.html",
+    "epubUrl": "epub/16. INF7_PjBL_Keseimbangan_Dunia_Virtual_dan_Nyata.epub"
   }
 ]
