@@ -16,5 +16,23 @@
     ],
     "htmlUrl": "html/1. INF7_PjBL_Berpikir_Komputasional.html",
     "epubUrl": "epub/1. INF7_PjBL_Berpikir_Komputasional.epub"
+  },
+  {
+    "id": "inf7-bab1-sub-b",
+    "title": "Algoritma dan Dasar Pemrograman",
+    "chapter": "Bab 1 • Subbab B",
+    "project": "Proyek Mini Algoritma & Logika Visual (Animasi/Kuis Scratch + Flowchart)",
+    "desc": "Mempelajari kode pemrograman, Sprite dan Backdrop (Scratch), 4 simbol dasar flowchart, perulangan (looping), percabangan (If–Else), gerbang logika, debugging, serta proyek PjBL 6 sintaks berdasarkan Buku Informatika Kelas VII Edisi Revisi 2023.",
+    "status": "Aktif",
+    "color": "blue",
+    "features": [
+      "Simulasi",
+      "Audio",
+      "Komik",
+      "Kode",
+      "Kuis"
+    ],
+    "htmlUrl": "html/2. INF7_PjBL_Algoritma_dan_Dasar_Pemrograman.html",
+    "epubUrl": "epub/2. INF7_PjBL_Algoritma_dan_Dasar_Pemrograman.epub"
   }
 ]
